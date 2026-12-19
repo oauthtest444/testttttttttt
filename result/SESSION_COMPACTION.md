@@ -844,3 +844,12 @@ Confirmed low-impact read-only cross-project IDOR `VULN-20261031-001` in DataFin
 - agent_outcome: failure
 - workflow_status: failure
 - note: Agent-created compaction is authoritative; this closeout records how the run ended.
+
+## Workflow closeout
+
+- timestamp: 2026-12-19T11:24:56Z
+- run_id: 50481415048
+- event: schedule
+- agent_outcome: failure
+- workflow_status: failure
+- note: Agent-created compaction is authoritative; this closeout records how the run ended.
